@@ -4,9 +4,9 @@ import { personal } from "../data/portfolio";
 const codeLines = [
   { num: 1, indent: 0, tokens: [{ type: "keyword", text: "const" }, { type: "whitespace", text: " " }, { type: "variable", text: "developer" }, { type: "whitespace", text: " " }, { type: "operator", text: "=" }, { type: "whitespace", text: " " }, { type: "punctuation", text: "{" }] },
   { num: 2, indent: 1, tokens: [{ type: "property", text: "name" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "string", text: '"Doha Mustafa"' }, { type: "punctuation", text: "," }] },
-  { num: 3, indent: 1, tokens: [{ type: "property", text: "role" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "string", text: '"Frontend Developer & Web Creator"' }, { type: "punctuation", text: "," }] },
+  { num: 3, indent: 1, tokens: [{ type: "property", text: "role" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "string", text: '"Full-Stack & Web Developer"' }, { type: "punctuation", text: "," }] },
   { num: 4, indent: 1, tokens: [{ type: "property", text: "location" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "string", text: '"Kigali, Rwanda"' }, { type: "punctuation", text: "," }] },
-  { num: 5, indent: 1, tokens: [{ type: "property", text: "stack" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "punctuation", text: "[" }, { type: "string", text: '"React"' }, { type: "punctuation", text: "," }, { type: "whitespace", text: " " }, { type: "string", text: '"JavaScript"' }, { type: "punctuation", text: "," }, { type: "whitespace", text: " " }, { type: "string", text: '"CSS"' }, { type: "punctuation", text: "]" }, { type: "punctuation", text: "," }] },
+  { num: 5, indent: 1, tokens: [{ type: "property", text: "stack" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "punctuation", text: "[" }, { type: "string", text: '"React"' }, { type: "punctuation", text: "," }, { type: "whitespace", text: " " }, { type: "string", text: '"JavaScript"' }, { type: "punctuation", text: "," }, { type: "whitespace", text: " " }, { type: "string", text: '"CSS"' }, { type: "punctuation", text: "," }, { type: "whitespace", text: " " }, { type: "string", text: '"FastAPI"' }, { type: "punctuation", text: "]" }, { type: "punctuation", text: "," }] },
   { num: 6, indent: 1, tokens: [{ type: "property", text: "currentlyBuilding" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "string", text: '"StudyAI"' }, { type: "punctuation", text: "," }] },
   { num: 7, indent: 1, tokens: [{ type: "property", text: "openToWork" }, { type: "punctuation", text: ":" }, { type: "whitespace", text: " " }, { type: "keyword", text: "true" }] },
   { num: 8, indent: 0, tokens: [{ type: "punctuation", text: "}" }] },
@@ -18,6 +18,7 @@ const techBadges = [
   { name: "CSS", color: "#1572B6", glow: "rgba(21, 114, 182, 0.4)" },
   { name: "JS", color: "#F7DF1E", glow: "rgba(247, 223, 30, 0.4)" },
   { name: "React", color: "#61DAFB", glow: "rgba(97, 218, 251, 0.4)" },
+  { name: "FastAPI", color: "#009688", glow: "rgba(0, 150, 136, 0.4)" },
 ];
 
 export default function Hero() {

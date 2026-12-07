@@ -19,8 +19,8 @@ export default function About() {
             <div className="highlight">
               <div className="highlight-icon">{icons.component}</div>
               <div>
-                <strong>Frontend Focus</strong>
-                <span>React, JavaScript, CSS</span>
+                <strong>Full-Stack Focus</strong>
+                <span>React, JavaScript, FastAPI</span>
               </div>
             </div>
             <div className="highlight">
@@ -41,9 +41,9 @@ export default function About() {
             </div>
             <pre className="code-snippet"><code>{`const developer = {
   name: "Doha Mustafa",
-  role: "Frontend Developer",
+  role: "Full-Stack & Web Developer",
   location: "Kigali, Rwanda",
-  stack: ["React", "JavaScript", "CSS"],
+  stack: ["React", "JavaScript", "FastAPI"],
   currentlyBuilding: "StudyAI",
   openToWork: true
 };`}</code></pre>

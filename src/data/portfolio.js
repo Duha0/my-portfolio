@@ -1,6 +1,6 @@
 export const personal = {
   name: "Doha Mustafa",
-  title: "Frontend Developer & Web Creator",
+  title: "Full-Stack & Web Developer",
   location: "Kigali, Rwanda",
   github: "https://github.com/Duha0",
   email: "dm6360043@gmail.com",
@@ -12,8 +12,8 @@ export const personal = {
 export const about = {
   paragraphs: [
     "I am a Business Information Technology student based in Kigali, Rwanda. I build modern, responsive websites and interactive web applications.",
-    "My toolkit includes HTML, CSS, JavaScript, React, Git, and GitHub. I strengthen these skills by shipping real projects.",
-    "My main project is StudyAI, an AI-powered study platform. I focus on practical learning, building useful products, and solving real problems.",
+    "My toolkit includes HTML, CSS, JavaScript, React, Git, GitHub, FastAPI, and PostgreSQL. I strengthen these skills by shipping real end-to-end projects.",
+    "My main project is StudyAI, an AI-powered study platform with authentication, PDF uploads, AI-generated summaries, quizzes, flashcards, and usage limits. I focus on practical learning, building useful products, and solving real problems.",
   ],
 };
 
@@ -87,27 +87,9 @@ export const featuredProjects = [
     live: "https://findit-project-two.vercel.app/",
   },
   {
-    name: "Login / Signup UI",
-    description: "A responsive login and signup user interface.",
-    tech: [],
-    visual: "login",
-    image: "/images/projects/login-form-png.jpeg",
-    github: "",
-    live: "https://login-form-dusky-five.vercel.app/",
-  },
-  {
-    name: "Digital Clock",
-    description: "A digital clock display.",
-    tech: [],
-    visual: "clock",
-    image: "/images/projects/digital-clock.png",
-    github: "",
-    live: "https://digital-clock-nine-brown.vercel.app/",
-  },
-  {
     name: "Currency Exchange",
     description: "A responsive currency exchange application for converting between currencies.",
-    tech: [],
+    tech: ["HTML5", "CSS3", "JavaScript"],
     visual: "currency",
     image: "/images/projects/currency-exchang.png",
     github: "",
@@ -116,7 +98,7 @@ export const featuredProjects = [
   {
     name: "Weather App",
     description: "A responsive weather application for checking current conditions.",
-    tech: [],
+    tech: ["HTML5", "CSS3", "JavaScript"],
     visual: "weather",
     image: "/images/projects/weather-png.jpeg",
     github: "",
@@ -125,7 +107,7 @@ export const featuredProjects = [
   {
     name: "Quiz App",
     description: "An interactive quiz application with questions and score tracking.",
-    tech: [],
+    tech: ["HTML5", "CSS3", "JavaScript"],
     visual: "quiz",
     image: "/images/projects/quiz-app-png.jpeg",
     github: "",
@@ -134,38 +116,11 @@ export const featuredProjects = [
   {
     name: "To-Do List",
     description: "A responsive task manager for creating and tracking to-do items.",
-    tech: [],
+    tech: ["HTML5", "CSS3", "JavaScript"],
     visual: "todo",
     image: "/images/projects/to-do-list-app.png",
     github: "",
     live: "https://responsive-to-do-tasks.vercel.app/",
-  },
-  {
-    name: "Password Generator",
-    description: "Generate secure passwords.",
-    tech: [],
-    visual: "password",
-    image: "/images/projects/password-generator.png",
-    github: "",
-    live: "https://password-generator-ws.vercel.app/",
-  },
-  {
-    name: "Guess the Number",
-    description: "A number guessing game.",
-    tech: [],
-    visual: "guess",
-    image: "/images/projects/guess-number.png",
-    github: "",
-    live: "https://guess-the-number-responsive-ws.vercel.app/",
-  },
-  {
-    name: "Counter",
-    description: "A simple counter application.",
-    tech: [],
-    visual: "counter",
-    image: "/images/projects/counter.png",
-    github: "",
-    live: "https://responsive-counter.vercel.app/",
   },
 ];
 
